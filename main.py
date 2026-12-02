@@ -9,7 +9,7 @@ import os
 
 RECIPE = """Midnight Salted-Honey Toast
 One thick slice of white bread. Butter, honey, cinnamon, flaky salt.
-Toast the bread until golden and crisp at the edges. Butter it generously while hot, so it melts deep into the crumb. Drizzle honey in slow zigzags, dust with cinnamon, and finish with a pinch of flaky salt. Eat it standing in the kitchen, warm and sticky — the salt makes the honey taste like caramel, and the whole slice is gone in four bites."""
+Toast the bread about 2 minutes, until golden and crisp at the edges. Butter it generously while hot, so it melts deep into the crumb. Drizzle honey in slow zigzags, dust with cinnamon, and finish with a pinch of flaky salt. If you like heat, swap the cinnamon for a pinch of chilli flakes. Eat it standing in the kitchen, warm and sticky — the salt makes the honey taste like caramel, and the whole slice is gone in four bites."""
 
 
 def build_recipe():
